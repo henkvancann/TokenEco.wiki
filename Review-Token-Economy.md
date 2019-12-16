@@ -61,5 +61,5 @@ B. how can you prove that you are the only one controlling the key to the public
 
 18. Page 168, Pph 2: ..."However many economists would argue ... (GDP)." Why is that a valid claim and uniquely applicable for fiat currencies? You validate the claim by not commenting on the argument with a linking phrase. Is it more reasonable that local or topical tokens and crypto currencies are backed by the specific regional economic activity? I would say yes.
 
-19. Page 168, Pph 4: "the chicken and egg" problem refers to the bootstrapping mechanism that does the job? I don't see the problem, I think it has been solved? Described for example here: https://blog.goodaudience.com/how-you-can-bootstrap-network-effects-in-crypto-3ba4d84c8cb8 but there's a lot on bootstrapping crypto currency networks.
+19. Page 168, Pph 4: "the chicken and egg problem" refers to the bootstrapping mechanism that does the job? I don't see the problem, I think it has been solved? Described for example here: https://blog.goodaudience.com/how-you-can-bootstrap-network-effects-in-crypto-3ba4d84c8cb8 but there's a lot on bootstrapping crypto currency networks.
 
