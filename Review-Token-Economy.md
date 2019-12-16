@@ -1,10 +1,26 @@
 This is my detailed review of the book Token Economy, written by Shermin Voshmgir.
 
-# General observation
+## General observation
 It is a great book. Shermin did very well explaining the fundamental and complex issues in understandable wording. The list of remarks below might come across as criticism. But that is not the case. It is aimed at making the book even better.
 
+## Review
+For the sake of brevity my review is very directly formulated. However, it is always an _opinion_ that the text could be improved, even though it might be based on facts.
+
+Between {HvC:[text]} you will find explanation and / or opinion.
+
 ****Pph = Paragraph****
+****IAM = Identity and Access Management****
 
 Page 30, Pph 1 : SETI@home was the first? https://en.wikipedia.org/wiki/SETI@home 
 
-Page 30, Pph 4 : 
+Page 30, Pph 4-1: The wallet manager manages cryptographic keys and the blockchain address -> addresses (plural)
+The wallet manager manages cryptographic keys and the related / corresponding blockchain addresses. 
+{HvC: imo more accurate, In Pph 5 same: 'private key and related blockchain addresses'}
+
+Page 30, Pph 4-2:
+last sentence ends with "...-> Smart Contract -> Blockchain." Maybe better to amend 'database' : "...-> Smart Contract -> Blockchain -> Database."
+{HvC: A blockchain ideally only stores proofs and pointers, it is not a database in the regular meaning of the word. The blockchain proves and points to content in databases.}
+
+Page 31, Pph 1: "Without...the blockchain." Add a short sentence after this and the next sentence: However, to explore the blockchain no authentication is needed."</BR>
+{HvC: the verb interact and the noun 'digital identity' are both ambiguous in this perspective. To add data to a blockchain you need to sign (authenticate) with your private key (which represents your digital identity, regardless how secure we think this is). To explore (see, watch and analyse) all the data on the blockchain, no authentication is needed.
+All Identi
