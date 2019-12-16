@@ -51,6 +51,6 @@ last sentence ends with "...-> Smart Contract -> Blockchain." Maybe better to am
 
 15. Page 147, Pph 2: Diamonds are different, they can be uniquely identified using light beams. The resulting spectrum is like a fingerprint. For that reason you could add diamonds on page 149 to 'a piece of art'. To read more: Everledger was (one of) the first to use this feature  https://www.ledgerinsights.com/everledger-upgrades-blockchain-platform-expands-beyond-diamonds/ .
 
-16. Page 150, Pph 3: In such cases, authorities could ... Amazon. Yes they can, however, 2 questions: <br />
+16. Page 150, Pph 3: "In such cases, authorities could ... Amazon." Yes they can, however, 2 questions: <br />
 A. how can you prove that you lost key to the address that they've linked?  <br />
 B. how can you prove that you are the only one controlling the key to the public address linked to third party data.
