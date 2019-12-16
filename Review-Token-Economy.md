@@ -54,3 +54,6 @@ last sentence ends with "...-> Smart Contract -> Blockchain." Maybe better to am
 16. Page 150, Pph 3: "In such cases, authorities could ... Amazon." Yes they can, however, 2 questions: <br />
 A. how can you prove that you lost key to the address that they've linked?  <br />
 B. how can you prove that you are the only one controlling the key to the public address linked to third party data.
+
+17. Page 157, Pph 1: I think the notion of 'asset backing' needs to be introduced here. If not, this paragraph is a hollow cry. Asset backing is vital. If you can't prove and assure a one to one relation of every asset to its digital representation from start to finish, it makes no sense to use a blockchain for transparency, immutability and traceability. Because: garbage in, garbage out. Asset backing is one of the key problems we have in (agro) supply chains, especially when we're talking about commodities.
+
