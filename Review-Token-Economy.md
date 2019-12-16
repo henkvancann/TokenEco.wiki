@@ -57,3 +57,9 @@ B. how can you prove that you are the only one controlling the key to the public
 
 17. Page 157, Pph 1: I think the notion of 'asset backing' needs to be introduced here. If not, this paragraph is a hollow cry. Asset backing is vital. If you can't prove and assure a one to one relation of every asset to its digital representation from start to finish, it makes no sense to use a blockchain for transparency, immutability and traceability. Because: garbage in, garbage out. Asset backing is one of the key problems we have in (agro) supply chains, especially when we're talking about commodities.
 
+18. Page 158, Pph 1: It is a large paragraph and the question "How would you know?!" There is no way to support the claims. The service the claims (with attestations), you need to actual data and not only the proofs on the chain, represented by a token.
+
+18. Page 168, Pph 2: ..."However many economists would argue ... (GDP)." Why is that a valid claim and uniquely applicable for fiat currencies? You validate the claim by not commenting on the argument with a linking phrase. Is it more reasonable that local or topical tokens and crypto currencies are backed by the specific regional economic activity? I would say yes.
+
+19. Page 168, Pph 4: "the chicken and egg" problem refers to the bootstrapping mechanism that does the job? I don't see the problem, I think it has been solved? Described for example here: https://blog.goodaudience.com/how-you-can-bootstrap-network-effects-in-crypto-3ba4d84c8cb8 but there's a lot on bootstrapping crypto currency networks.
+
