@@ -23,6 +23,6 @@ Page 30, Pph 4-2:
 last sentence ends with "...-> Smart Contract -> Blockchain." Maybe better to amend 'database' : "...-> Smart Contract -> Blockchain -> Database."
 {HvC: A blockchain ideally only stores proofs and pointers, it is not a database in the regular meaning of the word. The blockchain proves and points to content in databases.}
 
-Page 31, Pph 1: "Without...the blockchain." Add a short sentence between this - and the next sentence: However, to explore the blockchain no authentication is needed."</BR>
+Page 31, Pph 1: "Without...the blockchain." Add a short sentence between this - and the next sentence: "However, to explore the blockchain no authentication is needed."</BR>
 {HvC: the verb interact and the noun 'digital identity' are both ambiguous in this perspective. To add data to a blockchain you need to sign (authenticate) with your private key (which represents your digital identity, regardless how secure we think this is). To explore (see, watch and analyse) all the data on the blockchain, no authentication is needed.
 All Identi
