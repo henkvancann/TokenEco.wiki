@@ -32,6 +32,16 @@ last sentence ends with "...-> Smart Contract -> Blockchain." Maybe better to am
 6. Page 52, Pph 1: encrypted copies of information are stored -> encrypted proofs are stored<br />
 {HvC: on a smartly engineered blockchain you won't see much data or encrypted data. See also 3. }
 
-7. Page 54, Pph 1: ..."in the backend of the internet." -> in the backend of the internet and local data storages.
+7. Page 54, Pph 1: ..."in the backend of the internet." -> in the backend of the internet and local data storages.<br />
 {HvC: There is no reason to limit the reach, because the proofs on a blockchain can point back to data behind a firewall or an IAM wall and the proof doesn't reveal any sensitive data at face value.}
+
+8. Page 65, Pph 2: ETH is the fork, ETC is the original Ethereum chain. 
+
+9. Page 67, Pph 2: "Blockchain protocols operate on top of the internet..." Really? I think they 'currently mainly' operate on top of the internet. However, strictly speaking blockchain protocols don't need the internet.
+
+10. Page 109, Pph 2: ... "and therefore represent a point of centralization." I think this deduction lacks the distinction between Roles and Actors. If it were the individual actors DAOs rely on, then you would be right. But most governance systems are organised around Roles that can be fulfilled by any actor, and by these means, arguably sufficient decentralisation can be achieved.
+
+11. Page 117, Pph 1:  ..."require a majority"... What do you exactly mean? which decision? greater than 50% support? by whom? Anyhow, it can't be stated in general terms. It depends on the topic or the weight of the decision that needs to be made. Some decision need >50%, some >95%. Depends on the details of the bitcoin protocol. Further reading for example: https://medium.com/@galea/bitcoin-development-who-can-change-the-core-protocol-478b8ac5fe43, but many more available online.
+
+12. Page 133, Pph 3: "The question is whether ... is law" Basically this the same point I'd like to make as point 10. It is a role-based power, not identity-based or entity-based. The idea is that anyone can join up with the team and apply for a role. There are consensus rules in the team and / or a DAO that handles the hiring and firing of individuals. Git version management enables decentralised teams to take it one step further: anyone can merge any result from any developer in a new branche and take it from there.
 
