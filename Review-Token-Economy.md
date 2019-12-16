@@ -49,5 +49,5 @@ last sentence ends with "...-> Smart Contract -> Blockchain." Maybe better to am
 
 14. Page 140, Pph 2: "Tokens also have the potential ... system." How can tokens do this? It is the ecosystem that does the things mentioned in that sentence.
 
-15. Page 140, Pph 2: Diamonds are different, they can be uniquely identified using light beams. The resulting spectrum is like a fingerprint. To read more: Everledger was (one of) the first to use this feature  https://www.ledgerinsights.com/everledger-upgrades-blockchain-platform-expands-beyond-diamonds/ .
+15. Page 147, Pph 2: Diamonds are different, they can be uniquely identified using light beams. The resulting spectrum is like a fingerprint. To read more: Everledger was (one of) the first to use this feature  https://www.ledgerinsights.com/everledger-upgrades-blockchain-platform-expands-beyond-diamonds/ .
 
