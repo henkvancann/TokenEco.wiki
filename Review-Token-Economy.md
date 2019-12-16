@@ -45,4 +45,9 @@ last sentence ends with "...-> Smart Contract -> Blockchain." Maybe better to am
 
 12. Page 133, Pph 3: "The question is whether ... is law" Basically this the same point I'd like to make as point 10. It is a role-based power, not identity-based or entity-based. The idea is that anyone can join up with the team and apply for a role. There are consensus rules in the team and / or a DAO that handles the hiring and firing of individuals. Git version management enables decentralised teams to take it one step further: anyone can merge any result from any developer in a new branche and take it from there.
 
-13. Page 134, Pph 1: "Experience from...word." It comes across as an strong opinion. Related to 10. and 12. I could easily argue against it. But should we argue on this? I would rephrase this because the governance of open public blockchain (or crypto currency based) ecosystem is the best thing we have since sliced bread. Is it perfect?, no of course not, it's in its infancy. But just like the first mass produced cars the far more perfectioned vehicles still have the same building blocks and components present to make the innovation work.
+13. Page 134, Pph 1: "Experience from...word." It comes across as an strong opinion. Refering to 10. and 12. I could easily argue against it. But should we argue on this? I would rephrase this because the governance of open public blockchain (or crypto currency based) ecosystem is the best thing we have since sliced bread. Is it perfect?, no of course not, it's in its infancy. But just like the first mass produced cars the far more perfectioned vehicles still have the same building blocks and components present to make the innovation work.
+
+14. Page 140, Pph 2: "Tokens also have the potential ... system." How can tokens do this? It is the ecosystem that does the things mentioned in that sentence.
+
+15. Page 140, Pph 2: Diamonds are different, they can be uniquely identified using light beams. The resulting spectrum is like a fingerprint. To read more: Everledger was (one of) the first to use this feature  https://www.ledgerinsights.com/everledger-upgrades-blockchain-platform-expands-beyond-diamonds/ .
+
