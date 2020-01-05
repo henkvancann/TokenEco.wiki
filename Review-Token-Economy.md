@@ -63,3 +63,20 @@ B. how can you prove that you are the only one controlling the key to the public
 
 19. Page 168, Pph 4: "the chicken and egg problem" refers to the bootstrapping mechanism that does the job? I don't see the problem, I think it has been solved? Described for example here: https://blog.goodaudience.com/how-you-can-bootstrap-network-effects-in-crypto-3ba4d84c8cb8 but there's a lot on bootstrapping crypto currency networks.
 
+20. Page 170, Pph 2: Consider the legal (backing) issues of these asset backing tokens? To extent your example of real estate tokens: what could come into play is hassle with cadastre, mortgage registry, mandatory life insurance, etc.
+
+21. Page 171, Pph 3: Apart from key management {hvc: I agree with you: a nightmare and a long way to go} we have to consider **back-up** key management or people call it 'smart custodianship' (Christopher Alan) or 'estate planning' (Pamela Morgan).
+
+22. Page 171, Pph 4: "If you can taint..." -> Who is you? I think you suggest 'anyone', but that would not be specific enough. If 'you' is a body with authority or 'you' is just a world citizen, that makes the hell of difference.
+
+23. Page 172, Pph 2: Please explain the "network externalities"
+
+23. Page 172, Pph 3: Please explain the "bottleneck of token trading..." Consider adding 'key management' here too.
+
+
+
+
+
+
+
+
