@@ -81,7 +81,7 @@ B. how can you prove that you are the only one controlling the key to the public
 
 28. Page 185, Pph 1: Complexity >   ->   Centralisation > 
 
-29. Page 185, Pph 4: Derivatives are very distant from the open public blockchain idea / bitcoin vision. It's a small step to stable coins, but a giant leap to derivatives. Some 
+29. Page 185, Pph 4: Derivatives undermine the open public blockchain idea / bitcoin vision. It's a small step to stable coins, but to me it is a giant leap to derivatives in suggesting they might be a solution to price volatility. It is
 
 
 
