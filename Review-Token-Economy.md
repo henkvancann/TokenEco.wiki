@@ -71,7 +71,18 @@ B. how can you prove that you are the only one controlling the key to the public
 
 23. Page 172, Pph 2: Please explain the "network externalities"
 
-23. Page 172, Pph 3: Please explain the "bottleneck of token trading..." Consider adding 'key management' here too.
+24. Page 172, Pph 3: Please explain the "bottleneck of token trading..." Consider adding 'key management' here too.
+
+25. Page 173, Pph 3: "Bitcoin does, therefore, not live up to its own ..." -> Bitcoin does, therefore, not YET live up to its own ... is safer and more future resistant; it makes all outcomes possible. 
+
+26. Page 176, Pph 3 bottom: What do you mean with 'stable' value? Compared to what, what is the time frame you observe.
+
+27. Page 182, Pph 3: The possibility of gaming the system / protocol set up by the smart contracts has to be resolved too?
+
+28. Page 185, Pph 1: Complexity >   ->   Centralisation > 
+
+29. Page 185, Pph 4: Derivatives are very distant from the open public blockchain idea / bitcoin vision. It's a small step to stable coins, but a giant leap to derivatives. Some 
+
 
 
 
