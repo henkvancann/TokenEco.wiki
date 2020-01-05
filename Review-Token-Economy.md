@@ -81,8 +81,12 @@ B. how can you prove that you are the only one controlling the key to the public
 
 28. Page 185, Pph 1: Complexity >   ->   Centralisation > 
 
-29. Page 185, Pph 4: Derivatives undermine the open public blockchain idea / bitcoin vision. It's a small step to stable coins, but to me it is a giant leap to derivatives in suggesting they might be a solution to price volatility. It is
+29. Page 185, Pph 4: Derivatives undermine the open public blockchain idea / bitcoin vision. It's a small step to stable coins, but to me it is a giant leap to derivatives in suggesting they might be a solution to price volatility. Derivatives are for bitcoin what the devil is for God :) I don't have a clue how to overcome this in the text. Any creative ideas?
 
+30. Page 191, Pph 2 bottom: Exchanges listed ETC mainly from a moral point of view that it was correct to do so. ETH is the fork, ETC the original chain. ETC did not roll back its blockchain. On the contrary, the Ethereum Foundation under the leadership of Vitalik Buterin did the highly disputable thing to push through (in a hastily organised "voting" with consent that would not never pass a democracy test) the decision to roll back the blockchain and undo the theft in favour of a group of DAt-token investors {hvc: Of which I was one, by the way}. The foundation managed to keep the name ETH, but that disguised the fact that ETC is the original chain and ETH is the fork. The DAO fork was the moment the world lost the second immutable decentralised blockchain ecosystem, Ethereum, and because the smaller ETC chain has proved to be vulnerable to 51% attack.
+
+31. Page 215, Pph 1: I would plea for more focus on 'asset backing' here. It is the leading prerequisite for any meaningful discussion about asset tokens and fractional ownership. If you can't prove 1 to 1 asset backing (physical good vs. digital representation) at all times after the 'identification' phase, you're lost. 
+It is so hard to do, especially with commodities, that it is no wonder asset backing is one of the least respected and undervalue conditions to be met for meaningful token schemes.
 
 
 
