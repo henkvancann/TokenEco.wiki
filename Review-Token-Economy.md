@@ -88,6 +88,16 @@ B. how can you prove that you are the only one controlling the key to the public
 31. Page 215, Pph 1: I would plea for more focus on 'asset backing' here. It is the leading prerequisite for any meaningful discussion about asset tokens and fractional ownership. If you can't prove 1 to 1 asset backing (physical good vs. digital representation) at all times after the 'identification' phase, you're lost. 
 It is so hard to do, especially with commodities, that it is no wonder asset backing is one of the least respected and undervalue conditions to be met for meaningful token schemes.
 
+32. Page 219, Pph 1: + IV Asset Identity & Access Management?
+
+33. Page 230, Pph 2: "the fact that the Bitcoin Network is first and foremost an incentive machine..." -> it is a fact, but certainly not 'first and foremost'. The incentive protocol for miners is just a small building block of the platform of trust that the network constitutes for four different roles supporting few major design principles: e-cash system, immutability, self-sovereignty, decentralisation, neutrality, global, non-censorable. I've never seen "incentive machine" The sentence therefore represents a selective opinion. For consistency reasons I would label the statement as a personal opinion or change the content according to the reality.
+
+34. Page 231, Pph 1:"only a few lines of code" This text snippet is overly used in the book? You could search for it and see whether you agree and change the formulation a bit here and there.
+
+35. Page 231, Pph 4: Don't take ERC-20 token standard for granted in the book? There are quite a few known issues with ERC-20 tokens
+
+
+34. 
 
 
 
