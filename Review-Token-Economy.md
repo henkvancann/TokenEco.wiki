@@ -94,10 +94,7 @@ It is so hard to do, especially with commodities, that it is no wonder asset bac
 
 34. Page 231, Pph 1:"only a few lines of code" This text snippet is overly used in the book? You could search for it and see whether you agree and change the formulation a bit here and there.
 
-35. Page 231, Pph 4: Don't take ERC-20 token standard for granted in the book? There are quite a few known issues with ERC-20 tokens
-
-
-
+35. Page 264, Pph 4: Don't take ERC-20 token standard for granted in the book? There are quite a few known issues with ERC-20 tokens
 
 
 
