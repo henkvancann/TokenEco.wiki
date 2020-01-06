@@ -97,9 +97,6 @@ It is so hard to do, especially with commodities, that it is no wonder asset bac
 35. Page 231, Pph 4: Don't take ERC-20 token standard for granted in the book? There are quite a few known issues with ERC-20 tokens
 
 
-34. 
-
-
 
 
 
