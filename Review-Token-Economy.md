@@ -10,12 +10,13 @@ So again, Shermin, applause for your book and now you know the context of the fo
 ## Review
 For the sake of brevity my review is directly formulated. Mind you, it is always my _opinion_ that the text could be improved. Even if I come up with sheer facts, feel free to change nothing at all :)
 
-Between {HvC:[text]} you will find explanation and / or opinion.
+**Between {HvC:[text]} you will find explanation and / or opinion.**
 
-### Abbreviations I use
-*Pph = Paragraph*<br />
-*IAM = Identity and Access Management*
+### Abbreviations that I use
+**Pph = Paragraph**<br />
+**IAM = Identity and Access Management**
 
+### Numbered list in the flow of the book
 1. Page 30, Pph 1 : SETI@home was the first? https://en.wikipedia.org/wiki/SETI@home 
 
 2. Page 30, Pph 4-1: The wallet manager manages cryptographic keys and the blockchain address -> addresses (plural)
@@ -97,7 +98,9 @@ It is so hard to do, especially with commodities, that it is no wonder asset bac
 
 34. Page 231, Pph 1:"only a few lines of code" This text snippet is overly used in the book? You could search for it and see whether you agree and change the formulation a bit here and there.
 
-35. Page 264, Pph 4: Don't take ERC-20 token standard for granted in the book? There are quite a few known issues with ERC-20 tokens
+35. Page 264, Pph 4: Don't take ERC-20 token standard for granted in the book? There are quite a few known issues with ERC-20 tokens, and an important reason might be the observation that ERC20 standard itself will most probably be correct and consistent, but this standard leaves to much freedom for error and untidiness by users. 
+{HvC: [An analogy: The original programming language C 1970's was not very prescribing too and characterized as an "ugly programming language", because you write ugly code in it.]}
+
 
 
 
