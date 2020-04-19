@@ -1,12 +1,14 @@
 This is my detailed review of the book Token Economy, written by Shermin Voshmgir.
 
 ## General observation
-It is a great book. Shermin did very well explaining the fundamental and complex issues in understandable wording. The list of remarks below might come across as criticism. But that is not the case. It is aimed at making the book even better.
+It is a great book. Shermin did very well explaining the fundamental and complex issues in understandable wording. The list of remarks below might come across as criticism. But that is not the case. It is aimed at making the book even better than it already is.
 
-The review handles blockchain in its purest form. The bitcoin ecosystem brought about blockchain as one of its building blocks. To use that building block 'blockchain' in other ecosystems (private / permissioned) is of course allowed because it is all open source.
+My review treats the word _blockchain_ in its purest form. The bitcoin ecosystem brought about blockchain as one of its building blocks. To use that building block 'blockchain' in other ecosystems (private / permissioned) is perfectly fine. Because it is all open source. However readers should be aware that to set up and maintain a healthy decentralised open ecosystem is quite different than the implementation of a blockchain or the launch of a token.
+
+So again, Shermin, applause for your book and now you know the context of the following remarks.
 
 ## Review
-For the sake of brevity my review is very directly formulated. However, it is always an _opinion_ that the text could be improved, even though it might be based on facts.
+For the sake of brevity my review is directly formulated. Mind you, it is always my _opinion_ that the text could be improved. Even if I come up with sheer facts, feel free to change nothing at all :)
 
 Between {HvC:[text]} you will find explanation and / or opinion.
 
