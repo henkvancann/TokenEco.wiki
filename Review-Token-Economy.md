@@ -25,23 +25,23 @@ The wallet manager manages cryptographic keys and the related / corresponding bl
 
 3. Page 30, Pph 4-2:
 last sentence ends with "...-> Smart Contract -> Blockchain." Maybe better to amend 'database' : "...-> Smart Contract -> Blockchain -> Database."<br />
-{HvC: A blockchain ideally only stores proofs and pointers, it is not a database in the regular meaning of the word. The blockchain proves and points to content in databases.}
+{HvC: A blockchain ideally only stores proofs and pointers, it is not a database in the regular meaning of the word. The blockchain proofs -, signs - and 'points to' content in databases.}
 
-4. Page 31, Pph 1: "Without...the blockchain." Add a short sentence between this - and the next sentence: "However, to explore the blockchain no authentication is needed."<br />
-{HvC: the verb interact and the noun 'digital identity' are both ambiguous in this perspective. To add data to a blockchain you need to sign (authenticate) with your private key (which represents your digital identity, regardless how secure we think this is). To explore (see, watch and analyse) data on the blockchain, no authentication is needed. IAM measures imposed on blockchain-users tend to erode the unique benefits of blockchains.}
+4. Page 31, Pph 1: "Without...the blockchain." Maybe add a short sentence between this - and the next sentence: "However, to explore the blockchain no authentication is needed."<br />
+{HvC: the verb 'interact' and the noun 'digital identity' are both ambiguous in this perspective. To add data to a blockchain you need to sign (authenticate) with your private key (which represents your digital identity, regardless how secure we think this is). To explore (or: 'see, watch and analyse') data on the blockchain, no authentication is needed. IAM measures imposed on blockchain-users tend to erode the unique benefits of blockchains.}
 
 5. Page 31, Pph 3: ..."protocols led by blockchain," .... -> ..."protocols led by open public blockchain ecosystems,"<br />
 {HvC: Just 'blockchain' can't pull off the promise in the whole sentence. It takes to much text here to underpin the necessity of the amendments I suggest, but try me if you don't agree with the importance.}
 
 6. Page 52, Pph 1: encrypted copies of information are stored -> encrypted proofs are stored<br />
-{HvC: on a smartly engineered blockchain you won't see much data or encrypted data. See also 3. }
+{HvC: on a smartly engineered blockchain you won't see much data or encrypted data. See also point 3. }
 
 7. Page 54, Pph 1: ..."in the backend of the internet." -> in the backend of the internet and local data storages.<br />
-{HvC: There is no reason to limit the reach, because the proofs on a blockchain can point back to data behind a firewall or an IAM wall and the proof doesn't reveal any sensitive data at face value.}
+{HvC: There is no reason to limit the reach, because the proofs on a blockchain can point back to data behind a firewall or an IAM wall and the proofs don't reveal any sensitive data at face value.}
 
 8. Page 65, Pph 2: ETH is the fork, ETC is the original Ethereum chain. 
 
-9. Page 67, Pph 2: "Blockchain protocols operate on top of the internet..." Really? I think they 'currently mainly' operate on top of the internet. However, strictly speaking blockchain protocols don't need the internet.
+9. Page 67, Pph 2: "Blockchain protocols operate on top of the internet..." Really? I think they 'currently mainly' operate on top of the internet. Strictly speaking, blockchain protocols don't need the internet.
 
 10. Page 109, Pph 2: ... "and therefore represent a point of centralization." I think this deduction lacks the distinction between Roles and Actors. If it were the individual actors DAOs rely on, then you would be right. But most governance systems are organised around Roles that can be fulfilled by any actor, and by these means, arguably sufficient decentralisation can be achieved.
 
@@ -49,19 +49,20 @@ last sentence ends with "...-> Smart Contract -> Blockchain." Maybe better to am
 
 12. Page 133, Pph 3: "The question is whether ... is law" Basically this the same point I'd like to make as point 10. It is a role-based power, not identity-based or entity-based. The idea is that anyone can join up with the team and apply for a role. There are consensus rules in the team and / or a DAO that handles the hiring and firing of individuals. Git version management enables decentralised teams to take it one step further: anyone can merge any result from any developer in a new branche and take it from there.
 
-13. Page 134, Pph 1: "Experience from...word." It comes across as an strong opinion. Refering to 10. and 12. I could easily argue against it. But should we argue on this? I would rephrase this because the governance of open public blockchain (or crypto currency based) ecosystem is the best thing we have since sliced bread. Is it perfect?, no of course not, it's in its infancy. But just like the first mass produced cars the far more perfectioned vehicles still have the same building blocks and components present to make the innovation work.
+13. Page 134, Pph 1: "Experience from...word." It comes across as an strong opinion. Referring to 10. and 12. I could easily argue against it. But should we argue on this? I would rephrase this because the governance of open public blockchain (or crypto currency based) ecosystem is the best thing we have since sliced bread. Is it perfect?, no of course not, it's in its infancy. But just like the first mass produced cars the far more perfectioned vehicles still have the same building blocks and components present to make the innovation work.
 
-14. Page 140, Pph 2: "Tokens also have the potential ... system." How can tokens do this? It is the ecosystem that does the things mentioned in that sentence.
+14. Page 140, Pph 2: "Tokens also have the potential ... system." How can tokens do this? Isn't it the ecosystem using tokens that accomplishes the things mentioned in that sentence?
 
 15. Page 147, Pph 2: Diamonds are different, they can be uniquely identified using light beams. The resulting spectrum is like a fingerprint. For that reason you could add diamonds on page 149 to 'a piece of art'. To read more: Everledger was (one of) the first to use this feature  https://www.ledgerinsights.com/everledger-upgrades-blockchain-platform-expands-beyond-diamonds/ .
 
 16. Page 150, Pph 3: "In such cases, authorities could ... Amazon." Yes they can, however, 2 questions: <br />
 A. how can you prove that you lost key to the address that they've linked?  <br />
-B. how can you prove that you are the only one controlling the key to the public address linked to third party data.
+B. how can you prove that you are the only one controlling the key to the public address linked to third party data?
+The answer to question A and B is "you can't". That is why cryptocurrencies (and cryptography in a broader sense) have introduced a new situation.
 
-17. Page 157, Pph 1: I think the notion of 'asset backing' needs to be introduced here. If not, this paragraph is a hollow cry. Asset backing is vital. If you can't prove and assure a one to one relation of every asset to its digital representation from start to finish, it makes no sense to use a blockchain for transparency, immutability and traceability. Because: garbage in, garbage out. Asset backing is one of the key problems we have in (agro) supply chains, especially when we're talking about commodities.
+17. Page 157, Pph 1: I think the notion of 'asset backing' needs to be introduced here. If not, this paragraph is a hollow cry. Asset backing is vital. If you can't prove and assure a one to one relation of every asset to its digital representation from start to finish, it makes no sense to use a blockchain for transparency, immutability and traceability. Because: garbage in, garbage out. Asset backing is one of the key problems we have in (agro) supply chains, especially when we're dealing with commodities.
 
-18. Page 158, Pph 1: It is a large paragraph and the question "How would you know?!" There is no way to support the claims. The service the claims (with attestations), you need to actual data and not only the proofs on the chain, represented by a token.
+18. Page 158, Pph 1: Php1 is a large paragraph and the question "How would you know?!" There is no way to support the claims. The service the claims (with attestations), you need to actual data and not only the proofs on the chain, represented by a token.
 
 18. Page 168, Pph 2: ..."However many economists would argue ... (GDP)." Why is that a valid claim and uniquely applicable for fiat currencies? You validate the claim by not commenting on the argument with a linking phrase. Is it more reasonable that local or topical tokens and crypto currencies are backed by the specific regional economic activity? I would say yes.
 
@@ -100,8 +101,3 @@ It is so hard to do, especially with commodities, that it is no wonder asset bac
 
 35. Page 264, Pph 4: Don't take ERC-20 token standard for granted in the book? There are quite a few known issues with ERC-20 tokens, and an important reason might be the observation that ERC20 standard itself will most probably be correct and consistent, but this standard leaves to much freedom for error and untidiness by users. 
 {HvC: [An analogy: The original programming language C 1970's was not very prescribing too and characterized as an "ugly programming language", because you write ugly code in it.]}
-
-
-
-
-
