@@ -76,28 +76,29 @@ The answer to question A and B is "you can't". That is why cryptocurrencies (and
 
 23. Page 172, Pph 2: Please explain the "network externalities"
 
-24. Page 172, Pph 3: Please explain the "bottleneck of token trading..." Consider adding 'key management' here too.
+24. Page 172, Pph 3: Please explain the "bottleneck of token trading..." Consider adding 'key management'.
 
-25. Page 173, Pph 3: "Bitcoin does, therefore, not live up to its own ..." -> Bitcoin does, therefore, not YET live up to its own ... is safer and more future resistant; it makes all outcomes possible. 
+25. Page 173, Pph 3: "Bitcoin does, therefore, not live up to its own ..." -> Bitcoin does, therefore, "not YET live up to its own" ... is safer and more future resistant to state. Because it makes all outcomes possible. 
 
-26. Page 176, Pph 3 bottom: What do you mean with 'stable' value? Compared to what, what is the time frame you observe.
+26. Page 176, Pph 3 bottom: What do you mean with 'stable' value? Compared to what, what is the time frame you observe?
 
 27. Page 182, Pph 3: The possibility of gaming the system / protocol set up by the smart contracts has to be resolved too?
 
 28. Page 185, Pph 1: Complexity >   ->   Centralisation > 
 
-29. Page 185, Pph 4: Derivatives undermine the open public blockchain idea / bitcoin vision. It's a small step to stable coins, but to me it is a giant leap to derivatives in suggesting they might be a solution to price volatility. Derivatives are for bitcoin what the devil is for God :) I don't have a clue how to overcome this in the text. Any creative ideas?
+29. Page 185, Pph 4: Derivatives undermine the open public blockchain idea / bitcoin vision. It's a small step to stable coins, but to me it seems a giant leap to derivatives, by suggesting they might be a solution to price volatility. 
+{HvC:[Derivatives are an inevitable pain to bitcoin? I don't have a clue how to overcome this in the text. Any creative ideas?]}
 
-30. Page 191, Pph 2 bottom: Exchanges listed ETC mainly from a moral point of view that it was correct to do so. ETH is the fork, ETC the original chain. ETC did not roll back its blockchain. On the contrary, the Ethereum Foundation under the leadership of Vitalik Buterin did the highly disputable thing to push through (in a hastily organised "voting" with consent that would not never pass a democracy test) the decision to roll back the blockchain and undo the theft in favour of a group of DAt-token investors {hvc: Of which I was one, by the way}. The foundation managed to keep the name ETH, but that disguised the fact that ETC is the original chain and ETH is the fork. The DAO fork was the moment the world lost the second immutable decentralised blockchain ecosystem, Ethereum, and because the smaller ETC chain has proved to be vulnerable to 51% attack.
+30. Page 191, Pph 2 bottom: Exchanges listed ETC mainly from a moral point of view that it was correct to do so. ETH is the fork, ETC the original chain. ETC did not roll back its blockchain. On the contrary, the Ethereum Foundation under the leadership of Vitalik Buterin did the highly disputable thing to push through (in a hastily organised "voting" with consent that would not never pass a democracy test) the decision to roll back the blockchain and undo the theft in favour of a group of DAO-token investors {hvc: Of which I was one, by the way}. The foundation managed to keep the name ETH, but that disguised the fact that ETC is the original chain and ETH is the fork. The DAO fork was the moment the world lost the second immutable decentralised blockchain ecosystem, Ethereum, and because the smaller ETC chain has proved to be vulnerable to 51% attack.
 
 31. Page 215, Pph 1: I would plea for more focus on 'asset backing' here. It is the leading prerequisite for any meaningful discussion about asset tokens and fractional ownership. If you can't prove 1 to 1 asset backing (physical good vs. digital representation) at all times after the 'identification' phase, you're lost. 
-It is so hard to do, especially with commodities, that it is no wonder asset backing is one of the least respected and undervalue conditions to be met for meaningful token schemes.
+It is so hard to do, especially with commodities, that it is no wonder asset backing is one of the least respected and most undervalued? conditions to have to be met for meaningful token schemes.
 
 32. Page 219, Pph 1: + IV Asset Identity & Access Management?
 
 33. Page 230, Pph 2: "the fact that the Bitcoin Network is first and foremost an incentive machine..." -> it is a fact, but certainly not 'first and foremost'. The incentive protocol for miners is just a small building block of the platform of trust that the network constitutes for four different roles supporting few major design principles: e-cash system, immutability, self-sovereignty, decentralisation, neutrality, global, non-censorable. I've never seen "incentive machine" The sentence therefore represents a selective opinion. For consistency reasons I would label the statement as a personal opinion or change the content according to the reality.
 
-34. Page 231, Pph 1:"only a few lines of code" This text snippet is overly used in the book? You could search for it and see whether you agree and change the formulation a bit here and there.
+34. Page 231, Pph 1:"only a few lines of code" This text snippet is overly used in the book? You could search for it and see whether you agree with my remark, and change the formulation a bit here and there.
 
-35. Page 264, Pph 4: Don't take ERC-20 token standard for granted in the book? There are quite a few known issues with ERC-20 tokens, and an important reason might be the observation that ERC20 standard itself will most probably be correct and consistent, but this standard leaves to much freedom for error and untidiness by users. 
-{HvC: [An analogy: The original programming language C 1970's was not very prescribing too and characterized as an "ugly programming language", because you write ugly code in it.]}
+35. Page 264, Pph 4: Don't take ERC-20 token standard for granted in the book? There are quite a few known issues with ERC-20 tokens, and an important reason for this might be the observation that ERC20 standard itself is most probably correct and consistent, but the standard leaves too much room/freedom for error and untidiness by users of the standard. 
+{HvC: [An analogy: The original programming language C 1970's was not very prescribing too and characterized as an "ugly programming language", because you could write ugly code in it.]}
