@@ -12,7 +12,7 @@ For the sake of brevity my review is directly formulated. Mind you, it is always
 
 Between {HvC:[text]} you will find explanation and / or opinion.
 
-### LEGEND
+### Abbreviations I use
 *Pph = Paragraph*<br />
 *IAM = Identity and Access Management*
 
