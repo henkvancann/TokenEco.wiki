@@ -12,8 +12,9 @@ For the sake of brevity my review is directly formulated. Mind you, it is always
 
 Between {HvC:[text]} you will find explanation and / or opinion.
 
-****Pph = Paragraph****<br />
-****IAM = Identity and Access Management****
+### LEGEND
+*Pph = Paragraph*<br />
+*IAM = Identity and Access Management*
 
 1. Page 30, Pph 1 : SETI@home was the first? https://en.wikipedia.org/wiki/SETI@home 
 
